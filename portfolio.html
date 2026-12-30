@@ -1,0 +1,630 @@
+!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="syeda sheereen - Aspiring AI/ML Engineer, Python Developer and Software Developer.">
+    <meta name="author" content="Santhosh Jaggani">
+    <title>syeda Sheereen | Developer Portfolio</title>
+   <style>
+    /* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0f172a;
+    color: #e2e8f0;
+    line-height: 1.7;
+}
+
+/* HEADER */
+
+header {
+    background-color: #1e293b;
+    padding: 25px 8%;
+    text-align: center;
+}
+
+header h1 {
+    color: #a78bfa;
+    font-size: 35px;
+}
+
+header h1 span {
+    color: #38bdf8;
+}
+
+header p {
+    color: #cbd5e1;
+    margin-bottom: 15px;
+}
+
+/* NAVIGATION */
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* MAIN SECTIONS */
+
+main {
+    width: 85%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+section {
+    padding: 55px 25px;
+    margin: 25px 0;
+    background-color: #1e293b;
+    border-radius: 15px;
+}
+
+/* HEADINGS */
+
+h1, h2, h3, h4 {
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #a78bfa;
+    font-size: 28px;
+}
+
+h3 {
+    color: #38bdf8;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+/* HERO SECTION */
+
+#home + main section:first-child {
+    text-align: center;
+}
+
+#hero-title {
+    font-size: 38px;
+    color: white;
+}
+
+#hero-title strong {
+    color: #a78bfa;
+}
+
+#hero-title + h2 {
+    color: #38bdf8;
+}
+
+/* LINKS AND BUTTONS */
+
+a {
+    color: #38bdf8;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #a78bfa;
+}
+
+section a {
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* PROFILE IMAGE */
+
+figure {
+    text-align: center;
+    margin: 25px 0;
+}
+
+figure img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #a78bfa;
+}
+
+figcaption {
+    color: #38bdf8;
+    margin-top: 10px;
+}
+
+/* LISTS */
+
+ul {
+    padding-left: 25px;
+    margin-bottom: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* EDUCATION AND PROJECT CARDS */
+
+article {
+    background-color: #334155;
+    padding: 22px;
+    margin: 20px 0;
+    border-radius: 12px;
+    border-left: 4px solid #a78bfa;
+    transition: 0.3s;
+}
+
+article:hover {
+    transform: translateY(-5px);
+    background-color: #3b4b63;
+}
+
+/* CONTACT SECTION */
+
+address {
+    font-style: normal;
+}
+
+address a {
+    text-decoration: none;
+}
+
+/* HORIZONTAL LINE */
+
+hr {
+    border: none;
+    border-top: 1px solid #475569;
+    margin: 15px 0;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #1e293b;
+    text-align: center;
+    padding: 35px 15px;
+    margin-top: 30px;
+}
+
+footer h3 {
+    color: #a78bfa;
+}
+
+footer p {
+    color: #cbd5e1;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    main {
+        width: 95%;
+    }
+
+    header {
+        padding: 20px 10px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    section {
+        padding: 30px 18px;
+    }
+
+    #hero-title {
+        font-size: 27px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    figure img {
+        width: 160px;
+        height: 160px;
+    }
+}
+   </style> 
+</head>
+
+<body>
+
+    <!-- HEADER AND NAVIGATION -->
+
+    <header id="home">
+        <h1>Sheereen<span>.</span></h1>
+        <p>Aspiring AI/ML Engineer | Python Developer</p>
+
+        <nav aria-label="Main Navigation">
+            <a href="#home">Home</a> |
+            <a href="#about">About</a> |
+            <a href="#education">Education</a> |
+            <a href="#skills">Skills</a> |
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <hr>
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+
+        <section aria-labelledby="hero-title">
+
+            <p>WELCOME TO MY PORTFOLIO</p>
+
+            <h1 id="hero-title">
+                Hi, I'm <strong>Syeda sheereen</strong>
+            </h1>
+
+            <h2>Aspiring AI/ML Engineer & Python Developer</h2>
+
+            <p>
+                I'm a Computer Science Engineering student specializing
+                in Artificial Intelligence and Machine Learning.
+                I enjoy programming, solving problems, exploring
+                AI technologies and building practical projects.
+            </p>
+
+            <p>
+                My ambition is to become a skilled AI/ML Engineer
+                and Software Developer.
+            </p>
+
+            <p>
+                <a href="#projects">Explore My Projects →</a>
+                |
+                <a href="#contact">Get In Touch →</a>
+                | 
+
+            <h3>Connect With Me</h3>
+
+            <p>
+                <a href="https://github.com/sheereen-1607"
+                </a>
+                |
+                <a href="https://www.linkedin.com/in/syeda-sheereen-a910743a9?utm_source=share_via&utm_content=profile&utm_medium=member_android">
+                    LinkedIn ↗
+                </a>
+                |
+                <a href="mailto: syedasheereen647@gmail.com">
+                    Email ↗
+                </a>
+            </p>
+
+        </section>
+
+        <hr>
+
+        <!-- ABOUT SECTION -->
+
+        <section id="about">
+
+            <h2>About Me</h2>
+            <p>A little introduction about myself.</p>
+
+            <figure>
+                <img src="profile.jpg"
+                     alt="Syeda sheereen - Profile Photo"
+                     width="200">
+                <figcaption>syeda sheereen</figcaption>
+            </figure>
+
+            <h3>Student Developer & AI/ML Enthusiast</h3>
+
+            <p>
+                I'm Syeda sheereen, currently pursuing a Bachelor
+                of Technology in Computer Science and Engineering
+                with a specialization in Artificial Intelligence
+                and Machine Learning.
+            </p>
+
+            <p>
+                My programming journey focuses on Python,
+                Data Structures and Algorithms, problem-solving
+                and understanding AI and Machine Learning concepts.
+            </p>
+
+            <p>
+                I enjoy learning new technologies, experimenting
+                with ideas and developing practical applications
+                that solve real-world problems.
+            </p>
+
+            <p>
+                I believe in continuous learning, consistency
+                and improving my technical abilities every day.
+            </p>
+
+            <h3>Personal Information</h3>
+
+            <ul>
+                <li><strong>Name:</strong> Syeda sheereen</li>
+                <li><strong>Education:</strong> B.Tech CSE (AIML)</li>
+                <li><strong>Current Year:</strong> 2nd Year</li>
+                <li><strong>Location:</strong> Telangana, India</li>
+                <li><strong>Expected Graduation:</strong> 2029</li>
+                <li><strong>Career Goal:</strong> AI/ML Engineer</li>
+            </ul>
+
+        </section>
+
+        <hr>
+
+        <!-- EDUCATION SECTION -->
+
+        <section id="education">
+
+            <h2>My Education</h2>
+            <p>My academic journey.</p>
+
+            <article>
+                <h3>Bachelor of Technology (B.Tech)</h3>
+                <p><strong>St. Mary's Engineering College</strong></p>
+                <p>Computer Science and Engineering - AIML</p>
+                <p>Currently Pursuing 2nd Year</p>
+                <p>Expected Graduation: 2029</p>
+            </article>
+
+            <article>
+                <h3>Intermediate Education</h3>
+                <p>sri Chaitanya junior kalasala</p>
+            </article>
+
+            <article>
+                <h3>Secondary School Education</h3>
+                <p>Gautami talent high school</p>
+            </article>
+
+        </section>
+
+        <hr>
+
+        <!-- SKILLS SECTION -->
+
+        <section id="skills">
+
+            <h2>Technical Skills</h2>
+            <p>Technologies and concepts I'm learning.</p>
+
+            <h3>Programming Languages</h3>
+
+            <ul>
+                <li>Python</li>
+                <li>HTML5</li>
+                <li>Java - Learning</li>
+            </ul>
+
+            <h3>Core Technical Skills</h3>
+
+            <ul>
+                <li>Data Structures and Algorithms</li>
+                <li>Object-Oriented Programming</li>
+                <li>Problem Solving</li>
+                <li>Artificial Intelligence Fundamentals</li>
+                <li>Machine Learning Fundamentals</li>
+            </ul>
+
+            <h3>Tools and Technologies</h3>
+
+            <ul>
+                <li>Visual Studio Code</li>
+                <li>Git and GitHub</li>
+                <li>MySQL</li>
+            </ul>
+
+        </section>
+
+        <hr>
+
+        <!-- PROJECTS SECTION -->
+
+        <section id="projects">
+
+            <h2>My Projects</h2>
+            <p>Things I'm learning and building.</>
+
+                <p><strong>Status:
+
+                <h3>01. Python DSA Practice</h3>
+
+                <p>
+                    A personal Python programming repository
+                    focused on Data Structures and Algorithms,
+                    coding exercises, logical thinking and
+                    problem-solving techniques.
+                </p>
+
+                <h4>Technologies Used</h4>
+
+                <ul>
+                    <li>Python</li>
+                    <li>Data Structures</li>
+                    <li>Algorithms</li>
+                </ul>
+
+                <p><strong>Status:</strong> Learning and Practicing</p>
+
+                <a href="https://github.com/sheereen-1607"
+                   target="_blank" rel="noopener noreferrer">
+                    View GitHub Repository ↗
+                </a>
+
+            </article>
+
+            <hr>
+
+            <article>
+
+        </section>
+
+        <hr>
+
+        <!-- LEARNING JOURNEY -->
+
+        <section id="journey">
+
+            <h2>Currently Exploring</h2>
+            <p>My continuous learning journey.</p>
+
+            <article>
+                <h3>Python Programming</h3>
+                <p>
+                    Strengthening programming fundamentals
+                    and improving Python coding skills.
+                </p>
+            </article>
+
+            <article>
+                <h3>Data Structures and Algorithms</h3>
+                <p>
+                    Practicing coding problems and developing
+                    logical thinking and problem-solving abilities.
+                </p>
+            </article>
+
+            <article>
+                <h3>Artificial Intelligence and Machine Learning</h3>
+                <p>
+                    Understanding AI/ML fundamentals and
+                    exploring real-world applications.
+                </p>
+            </article>
+
+            <article>
+                <h3>Software Development</h3>
+                <p>
+                    Building practical applications and
+                    improving software development skills.
+                </p>
+            </article>
+
+        </section>
+
+        <hr>
+
+        <!-- CONTACT SECTION -->
+
+        <section id="contact">
+
+            <h2>Let's Connect</h2>
+
+            <p>
+                Have an opportunity, project idea or just want
+                to connect? I'd love to hear from you.
+            </p>
+
+            <h3>Contact Information</h3>
+
+            <address>
+
+                <p>
+                    <strong>Name:</strong>
+                    Syeda sheereen 
+                </p>
+
+                <p>
+                    <strong>Email:</strong>
+                    <a href="mailto: syedasheereen647@gmail.com">
+                        syedasheereen647@gmail.com
+                    </a>
+                </p>
+
+                <p>
+                    <strong>Phone:</strong>
+                    <a href="tel:+916281750353">
+                        +91 6281750353
+                    </a>
+                </p>
+
+                <p>
+                    <strong>Location:</strong>
+                    Deshmukhi, Telangana, India
+                </p>
+
+            </address>
+
+            <h3>Social Profiles</h3>
+
+            <ul>
+                <li>
+                    <a href="https://github.com/sheereen-1607"
+                       target="_blank" rel="noopener noreferrer">
+                        GitHub Profile
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://www.linkedin.com/in/syeda-sheereen-a910743a9?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                       target="_blank" rel="noopener noreferrer">
+                        LinkedIn Profile
+                    </a>
+                </li>
+            </ul>
+
+            <h3>Send Me an Email</h3>
+
+            <p>
+                <a href="mailto: syedasheereen647@gmail.com?subject=Portfolio%20Contact">
+                    Contact Me Through Email →
+                </a>
+            </p>
+
+        </section>
+
+    </main>
+
+    <hr>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h3>Syeda sheereen</h3>
+
+        <p>
+            Aspiring AI/ML Engineer | Python Developer
+        </p>
+
+        <p>
+            Building skills. Creating projects. Learning every day.
+        </p>
+
+        <p>
+            <a href="#home">Back to Top ↑</a>
+        </p>
+
+        <p>
+            &copy; 2026 Syeda sheereen. All Rights Reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>
